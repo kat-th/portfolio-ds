@@ -4,7 +4,7 @@ const experiences = [
     role: "Business Intelligence Engineer",
     company: "Amazon",
     description:
-      "Optimized AWS ETL workflows and Athena workloads supporting 40+ dashboards, reducing latency and improving reliability. Developed production risk and attribution models used across 300 AR buildings for network-level decision-making. Automated reporting processes to scale analytics across the AR network.",
+      "Led development of predictive attribution and risk models supporting 300+ robotic fulfillment centers, enabling data-driven operational decision-making at scale. Built and automated modeling pipelines in Python and AWS to productionize forecasting and performance insights. Partnered with operations and engineering teams to translate complex system dynamics into actionable metrics and scalable analytics solutions.",
     technologies: [
       "Python",
       "SQL",

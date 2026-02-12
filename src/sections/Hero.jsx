@@ -74,14 +74,17 @@ export const Hero = () => {
               <h1 className="text-3xl md:text-6xl lg:text-5xl font-bold leading-tight animate-fade-in animation-delay-100">
                 Hi, I'm Katie Ha <br />
                 <span className="text-primary italic glow-text text-2xl">
-                  Data & Anlytics Engineer
+                  Data Scientist
                 </span>
                 <br />
               </h1>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto animate-fade-in animation-delay-200">
-                I’m a data professional with 6+ years of experience building and
-                optimizing data workflows, automation tools, and ML models that
-                support operational decision-making at scale.
+                I’m a Data Scientist with 6+ years of experience applying
+                statistical modeling, machine learning, and large-scale data
+                analysis to drive operational and strategic decision-making. I
+                build end-to-end solutions that move from raw data to predictive
+                insight, combining analytical rigor with scalable engineering
+                practices.
               </p>
             </div>
 

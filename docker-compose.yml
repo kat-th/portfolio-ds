@@ -3,8 +3,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: katie-portfolio:latest
-    container_name: katie-portfolio
+    image: ds-portfolio:latest
+    container_name: ds-portfolio
     ports:
       - "3000:80"
     restart: unless-stopped

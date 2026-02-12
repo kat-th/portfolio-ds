@@ -8,7 +8,7 @@ const technologies = [
   "R",
   "Git",
   "CI/CD",
-  "Tableau",
+  "Tableau / Looker",
   "QuickSight",
   "ETL Pipeline",
   "A/B Testing",
@@ -42,25 +42,22 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I’m a data professional with 6+ years of experience working with
-                scalable data systems that power operational and strategic
-                decision-making. With experience spanning ETL design, cloud data
-                systems, and predictive modeling, I build end-to-end solutions
-                that move from raw data to actionable insight.
+                I specialize in translating complex, ambiguous business problems
+                into measurable, data-driven solutions. My work spans predictive
+                modeling, attribution analysis, forecasting, and performance
+                optimization across large operational networks. I’ve developed
+                site-level attribution models, risk forecasting frameworks, and
+                ramp performance models that supported 300+ fulfillment centers
+                and multi-million dollar operational initiatives.
               </p>
               <p>
-                My work sits at the intersection of engineering and analytics —
-                translating ambiguous business problems into reliable,
-                production-ready data systems. I’ve built automated migration
-                tools for 40+ dashboards, optimized large-scale Athena
-                workloads, and developed network-wide risk and attribution
-                models supporting 300+ fulfillment centers and multi-million
-                dollar operational initiatives.
-              </p>
-              <p>
-                I’m particularly interested in data engineering and analytics
-                engineering roles where I can deepen my impact on system design,
-                cloud-native architecture, and scalable data infrastructure.
+                With a strong foundation in Python, SQL, and AWS-based data
+                systems, I not only build and validate models but also
+                productionize them into automated workflows to ensure insights
+                are reliable, repeatable, and actionable. I’m particularly
+                interested in roles where I can deepen my impact in statistical
+                modeling, experimentation, and scalable machine learning systems
+                that influence real-world decisions.
               </p>
             </div>
           </div>
